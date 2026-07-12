@@ -31,6 +31,9 @@
       }
       .orb.one { top: -16rem; left: -12rem; background: radial-gradient(circle, #7757ff, transparent 68%); }
       .orb.two { right: -13rem; bottom: -18rem; background: radial-gradient(circle, #00d5b6, transparent 68%); animation-delay: -4s; }
+      nav { position: fixed; top: 1.5rem; right: 4vw; z-index: 2; display: flex; gap: .35rem; padding: .35rem; border: 1px solid rgba(255,255,255,.12); border-radius: 999px; background: rgba(13,16,36,.7); backdrop-filter: blur(12px); }
+      nav a { padding: .5rem .85rem; border-radius: 999px; color: #c8cce0; font: .75rem "DM Mono", monospace; text-decoration: none; transition: .2s ease; }
+      nav a:hover, nav a[aria-current="page"] { color: #fff; background: rgba(142,120,255,.22); }
       main {
         position: relative;
         width: min(90vw, 760px);
@@ -73,6 +76,11 @@
   <body>
     <div class="orb one"></div>
     <div class="orb two"></div>
+    <nav aria-label="Main navigation">
+      <a href="index.html" aria-current="page">Home</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+    </nav>
     <main>
       <div class="eyebrow">A fresh beginning</div>
       <h1>Hello, <span>world.</span></h1>
